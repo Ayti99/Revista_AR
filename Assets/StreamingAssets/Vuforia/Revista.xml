@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="archaeopteryx" size="1600.000000 1186.000000" />
+    <ImageTarget name="velociraptor" size="1024.000000 768.000000" />
+    <ImageTarget name="stegosaurio" size="447.000000 447.000000" />
+    <ImageTarget name="spinosaurio" size="713.000000 429.000000" />
+    <ImageTarget name="pterodactyl" size="2560.000000 1396.000000" />
+    <ImageTarget name="pachycephalosaurus" size="640.000000 461.000000" />
+    <ImageTarget name="mosasaurus" size="1408.000000 768.000000" />
+    <ImageTarget name="t-rex" size="2000.000000 1510.000000" />
+    <ImageTarget name="triceratops" size="640.000000 640.000000" />
+    <ImageTarget name="ankylosaurus" size="1800.000000 1200.000000" />
+  </Tracking>
+</QCARConfig>

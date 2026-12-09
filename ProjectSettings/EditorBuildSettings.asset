@@ -6,7 +6,55 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/Inicio.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Registro.unity
+    guid: b6af5ef9412c3f24a88f3aadfa59878f
+  - enabled: 1
+    path: Assets/Scenes/Historia.unity
+    guid: 5fd70e2e757e2c040a0c6a92389f44fe
+  - enabled: 1
+    path: Assets/Scenes/JuegoAR.unity
+    guid: 71030d29034246e4e8d92f244c6f9e6f
+  - enabled: 1
+    path: Assets/Scenes/Configuracion.unity
+    guid: 8c651bb174e10b34d9391a74152b3624
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: 4397261cfae4c71459206495f6fe7f10
+  - enabled: 1
+    path: Assets/Scenes/TablaLogros.unity
+    guid: a4a80fd056032a8429cea5655770f5bf
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_TRex.unity
+    guid: 226824e7fe207c24d895762f7ab59294
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Triceratops.unity
+    guid: 99420d0ac06b0274cbb977c5d18df137
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Velociraptor.unity
+    guid: bb998e7c52f2ee44f9496f83e6f276a6
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Spino.unity
+    guid: 28f3f1c65a3790b499e9c5ad55ebb4f8
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Mosa.unity
+    guid: 90e03b53cf9a74b4db99cd38745e2f9c
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Archaeopteryx.unity
+    guid: 823bca1273c0187448387dd37a451b84
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Stegosaurus.unity
+    guid: ab58a4c8fb434d44bbf66ab9a3bc9463
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Pachy.unity
+    guid: 195e40111d0f79b45b7e1cec499f5799
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Pterodactylus.unity
+    guid: 104eaeec8568fd741a810fd26b84d63e
+  - enabled: 1
+    path: Assets/Scenes/Formularios/Forum_Ankylosaurus.unity
+    guid: b7c7f3dd825f5be439e77239a830968a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
